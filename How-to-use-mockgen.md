@@ -1,8 +1,11 @@
 ## Prerequisite
 Edit .bashrc file before using mockgen
-`export GOROOT=/usr/local/go`
-`export GOPATH=$HOME/go`
-`export PATH=$GOPATH/bin:$GOROOT/bin:$PATH`
+
+```
+export GOROOT=/usr/local/go
+export GOPATH=$HOME/go
+export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
+```
 
 ## Install go-mock
 `go install go.uber.org/mock/mockgen@latest`
